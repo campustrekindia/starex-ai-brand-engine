@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>69 Error</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Space Mono', monospace;
+            background-color: #fafafa;
+            color: #1a1a1a;
+            overflow-x: hidden;
+        }
+
+        /* Floating Emojis Background */
+        .emoji-bg {
+            position: absolute;
+            font-size: 4rem;
+            opacity: 0.15;
+            z-index: -1;
+            animation: float 15s infinite ease-in-out;
+            user-select: none;
+        }
+
+        .e-1 { top: 10%; left: 10%; animation-delay: 0s; }
+        .e-2 { bottom: 20%; left: 15%; animation-delay: -2s; font-size: 6rem; }
+        .e-3 { top: 20%; right: 10%; animation-delay: -5s; }
+        .e-4 { bottom: 10%; right: 20%; animation-delay: -7s; font-size: 5rem; }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-40px) rotate(10deg); }
+        }
+
+        /* Brutalist / Minimalist borders */
+        .brutal-box {
+            background: white;
+            border: 2px solid #000;
+            box-shadow: 4px 4px 0px #000;
+            transition: all 0.2s ease;
+        }
+
+        .brutal-box:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 6px 6px 0px #000;
+        }
+        
+        .brutal-btn {
+            background: #000;
+            color: #fff;
+            border: 2px solid #000;
+            transition: all 0.2s ease;
+        }
+
+        .brutal-btn:hover {
+            background: #fff;
+            color: #000;
+            box-shadow: 4px 4px 0px #000;
+            transform: translateY(-2px);
+        }
+
+        .wiggle:hover {
+            animation: wiggle 0.5s ease-in-out infinite;
+        }
+
+        @keyframes wiggle {
+            0%, 100% { transform: rotate(-3deg); }
+            50% { transform: rotate(3deg); }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between relative">
+
+    <!-- Ambient Emoji Background -->
+    <div class="emoji-bg e-1">🛠️</div>
+    <div class="emoji-bg e-2">🌱</div>
+    <div class="emoji-bg e-3">💻</div>
+    <div class="emoji-bg e-4">✨</div>
+
+    <!-- Main Content -->
+    <main class="relative z-10 flex-grow flex flex-col items-center justify-center container mx-auto px-4 text-center max-w-3xl py-12">
+        
+        <!-- Status Badge -->
+        <div class="inline-block mb-8">
+            <span class="px-4 py-2 border-2 border-black bg-yellow-300 text-black font-bold text-sm tracking-wide shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
+                ⚠ WORK IN PROGRESS ⚠
+            </span>
+        </div>
+
+        <!-- Title -->
+        <h1 class="text-4xl md:text-7xl font-bold mb-4 tracking-tighter hover:tracking-widest transition-all duration-500 cursor-default uppercase">
+            6996 Error
+        </h1>
+        
+        <!-- Subtitle -->
+        <h2 class="text-lg md:text-xl font-bold mb-8 text-gray-700">
+            Admin is Breaking head to fix... Lemme know who's waiting?
+        </h2>
+
+        <!-- Description -->
+        <div class="bg-white border-2 border-black p-6 mb-10 max-w-lg mx-auto shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] text-left">
+            <p class="mb-4 text-sm md:text-base">
+                <span class="font-bold">Status:</span> Cooking code 👨‍🍳
+            </p>
+            <p class="text-gray-600 text-sm leading-relaxed">
+                Currently refactoring reality. The pixels are being polished and the bugs are being gently escorted out.
+                <br><br>
+                Check back soon for the new adithyareddy.online experience.
+            </p>
+        </div>
+
+        <!-- Countdown Timer -->
+        <div class="mb-4 font-bold uppercase tracking-widest text-xs">Launch Estimate</div>
+        <div class="flex justify-center gap-4 mb-12">
+            <div class="brutal-box p-4 w-20 md:w-24">
+                <div id="minutes" class="text-3xl md:text-4xl font-bold">30</div>
+                <div class="text-xs mt-1">mins</div>
+            </div>
+            <div class="self-center font-bold text-2xl">:</div>
+            <div class="brutal-box p-4 w-20 md:w-24">
+                <div id="seconds" class="text-3xl md:text-4xl font-bold">00</div>
+                <div class="text-xs mt-1">secs</div>
+            </div>
+        </div>
+
+        <!-- Notify Form -->
+        <div class="max-w-md mx-auto w-full">
+            <form action="https://formspree.io/f/xnjbpdwk" method="POST" class="flex flex-col sm:flex-row gap-3">
+                <input 
+                    type="email" 
+                    name="email"
+                    placeholder="Enter email for updates..." 
+                    class="flex-1 bg-white border-2 border-black px-4 py-3 focus:outline-none focus:shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transition-all font-mono text-sm placeholder-gray-400"
+                    required
+                >
+                <button type="submit" class="brutal-btn font-bold py-3 px-6 text-sm whitespace-nowrap">
+                    NOTIFY ME 🔔
+                </button>
+            </form>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full text-center py-8 bg-white/50 backdrop-blur-sm border-t-2 border-transparent">
+        <div class="flex justify-center gap-8 mb-4">
+            <a href="#" class="text-black hover:text-blue-600 text-2xl wiggle"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="text-black hover:text-gray-800 text-2xl wiggle"><i class="fab fa-github"></i></a>
+            <a href="#" class="text-black hover:text-blue-700 text-2xl wiggle"><i class="fab fa-linkedin"></i></a>
+        </div>
+        <p class="text-[11px] text-gray-500 uppercase tracking-widest">
+            © 2026 Adithya Reddy // All Rights Reserved
+        </p>
+    </footer>
+
+    <script>
+        // Set countdown for 30 minutes from NOW
+        // To make it persist across reloads in a real app, you'd save 'targetTime' to localStorage.
+        // For this demo, we reset to 30 mins on load.
+        
+        let targetDate;
+        
+        const savedTime = localStorage.getItem('adithya_countdown_target');
+        if (savedTime && new Date(savedTime) > new Date()) {
+             targetDate = new Date(savedTime);
+        } else {
+             targetDate = new Date();
+             targetDate.setMinutes(targetDate.getMinutes() + 30);
+             localStorage.setItem('adithya_countdown_target', targetDate);
+        }
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const distance = targetDate - now;
+
+            if (distance < 0) {
+                // When time is up
+                document.getElementById("minutes").innerText = "00";
+                document.getElementById("seconds").innerText = "00";
+                localStorage.removeItem('adithya_countdown_target'); // Reset for next time
+                return;
+            }
+
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById("minutes").innerText = minutes < 10 ? "0" + minutes : minutes;
+            document.getElementById("seconds").innerText = seconds < 10 ? "0" + seconds : seconds;
+        }
+
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+    </script>
+</body>
+</html>

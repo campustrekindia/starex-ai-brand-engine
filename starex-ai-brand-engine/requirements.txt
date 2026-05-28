@@ -1,0 +1,11 @@
+fastapi==0.111.1
+uvicorn[standard]==0.26.1
+apscheduler==3.11.1
+sqlalchemy==2.1.4
+pydantic==2.10.12
+requests==2.31.0
+python-dotenv==1.0.0
+google-api-python-client==2.96.0
+google-auth==2.22.0
+google-auth-oauthlib==1.0.0
+supabase==1.0.0

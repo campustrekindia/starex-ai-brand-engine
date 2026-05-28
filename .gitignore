@@ -1,0 +1,11 @@
+.env
+service-account.json
+venv/
+**/__pycache__/
+generated/
+.pytest_cache/
+*.pyc
+.DS_Store
+node_modules/
+dist/
+build/
